@@ -9,3 +9,4 @@ permalink: /link-page.html
 - [Gies faculty profile](https://giesbusiness.illinois.edu/profile/unnati-narang)
 - [Marketing Analytics Research Group](https://marg.giesbusiness.illinois.edu/)
 - [Applying Data Analytics in Marketing](https://www.coursera.org/learn/applying-data-analytics-business-in-marketing/)
+- [Introduction to Business Analytics: Communicating with Data](https://www.coursera.org/learn/intro-business-analytics)

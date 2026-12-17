@@ -5,7 +5,7 @@ The draft preserves 39 blog post URLs and 30 monthly archives. The Weebly ZIP co
 ## Before moving the domain
 
 - Verify a rendered GitHub Pages build, including article URLs and links from the old category and pagination pages.
-- The archive did not contain the media for the January 2021 e-commerce interview or the two older R examples. It had no page content for the Personal gallery, Videos, and Links. Current public links are retained where available.
+- The archive did not contain the media for the January 2021 e-commerce interview or the two older R examples. It had no page content for Videos and Links. Current public links are retained where available.
 - The Contact page uses email. The CV and research statement keep their Dropbox links.
 - The ZIP also contains legacy pages and course files that are outside the live navigation. Keep the ZIP as a backup and confirm which of those files were intended to remain public before importing them.
 
