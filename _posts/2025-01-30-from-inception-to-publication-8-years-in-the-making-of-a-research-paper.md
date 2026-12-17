@@ -1,13 +1,12 @@
 ---
-layout: default
+layout: narang-page
 title: "From Inception to Publication: 8 Years in the Making of a Research Paper"
 date: 2025-01-30
 permalink: /blog/from-inception-to-publication-8-years-in-the-making-of-a-research-paper/
+weebly_import: true
+show_date: true
 ---
 
-# From Inception to Publication: 8 Years in the Making of a Research Paper
-
-<time datetime="2025-01-30">January 30, 2025</time>
 
 <figure>
   <img src="https://www.unnatinarang.com/uploads/1/0/9/8/109864012/published/unnati.jpg?1738248813=" alt="Unnati Narang at the 2017 Marketing Science Conference" style="max-width: 100%; height: auto;">

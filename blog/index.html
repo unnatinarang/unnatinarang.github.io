@@ -1,0 +1,8 @@
+---
+layout: narang-page
+title: "Blog"
+permalink: /blog/
+---
+
+{% assign imported_posts = site.posts | where: 'weebly_import', true %}
+{% include narang-blog-list.html posts=imported_posts %}
