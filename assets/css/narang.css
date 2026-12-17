@@ -72,3 +72,10 @@ footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
 .archived-post-image { margin-block: 1.25rem; text-align: center; }
 .archive-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
 .content-page .archive-gallery figure { margin: 0; }
+
+.contact-resources { margin-top: 1.5rem; }
+.content-page .contact-resources h2 { margin: 0; }
+.contact-resources address { color: var(--muted); font-style: normal; }
+@media (min-width: 900px) {
+  .teaching-resources { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
