@@ -37,3 +37,9 @@ Shankar, Venkatesh and Unnati Narang (2020), “<a href="https://link.springer.c
 * Narang, Unnati and Puneet Arora,<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4315484"> &quot;Incentives to Work Out: Evidence from Field Experiments&quot;</a>
 
 * Narang, Unnati and Venkatesh Shankar, “<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3742745">Going Backward to Move Forward? The Effects of Backward Compatibility in Product Upgrade on Sales of Previous and New Generation Technology Products</a>"
+
+## Academic background
+
+She received her PhD in Marketing from Mays Business School, Texas A&M University in May 2020.
+
+Unnati’s research has been published/accepted at Marketing Science, Journal of Marketing Research, Quantitative Marketing and Economics, the Journal of the Academy of Marketing Science, and Review of Marketing Research. She was awarded the 2019 Mathew Joseph Emerging Scholar Award, the 2019 PDMA Emerging Scholar Award, the 2019 Mays Business School Outstanding Doctoral Student Award for Research, and the 2018 Shankar-Spiegel Best Dissertation Proposal Award, the AMA Emerging Scholar Award (Retail and Pricing) 2022, and the AMA Doctoral Student Award (Retail and Pricing) 2022, the 2023 Poets & Quants Top Business Undergrad Professor, the 2025 AMA TechSIG Young Scholar Award, the 2025 Central Illinois Forty Under 40, and was the finalist for the EMAC-AiMark Doctoral Dissertation Award 2021.

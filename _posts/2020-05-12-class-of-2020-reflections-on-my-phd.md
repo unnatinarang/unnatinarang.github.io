@@ -7,7 +7,7 @@ weebly_import: true
 show_date: true
 ---
 
-<img src="https://www.unnatinarang.com/uploads/1/0/9/8/109864012/published/1_1.jpg?1589295691=" alt="Picture" loading="lazy"> Five years. 2015-2020.
+<img src="/uploads/1/0/9/8/109864012/published/1_1.jpg" alt="Picture" loading="lazy"> Five years. 2015-2020.
 When I started my PhD five years ago, like any new incoming student experiencing the academic world for the first time, I had naive expectations about research and doctoral education. In this article, I share my own experience and challenge five myths new students often have about getting a PhD:
 ​1) It is all about grand ideas.
 Grand ideas are a good start. However, execution of a few good ideas is what gets you through. When I started my PhD in Marketing, I had the grand vision of researching how the mobile-first world impacts consumers and firms in different domains, including retail (how we shop), education (how we learn), and healthcare (how we access health services). Many first year PhD students come in with a grand vision and think they must pursue it all.

@@ -68,3 +68,7 @@ footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; }
 .content-page .blog-list { padding: 0; list-style: none; }
 .blog-list li { padding: .8rem 0; border-bottom: 1px solid var(--line); }
 .blog-list time { font-size: .86rem; margin-bottom: .15rem; }
+
+.archived-post-image { margin-block: 1.25rem; text-align: center; }
+.archive-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.content-page .archive-gallery figure { margin: 0; }

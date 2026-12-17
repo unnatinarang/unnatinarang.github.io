@@ -7,7 +7,7 @@ weebly_import: true
 show_date: true
 ---
 
-<img src="https://www.unnatinarang.com/uploads/1/0/9/8/109864012/published/screen-shot-2018-04-10-at-8-04-02-am.png?1523365489=" alt="Picture" loading="lazy"> The 36th UH Marketing Doctoral Symposium on April 6, 2018 served to do more than just enable dialog among emerging scholars in Marketing. With 10 research talks from scholars examining marketing problems from a behavioral and quantitative perspective, the symposium highlighted important current and future streams of research. These are best seen as starting steps, with a specific and narrow focus, potentially leading to more interesting research in future:
+<img src="/uploads/1/0/9/8/109864012/published/screen-shot-2018-04-10-at-8-04-02-am.png" alt="Picture" loading="lazy"> The 36th UH Marketing Doctoral Symposium on April 6, 2018 served to do more than just enable dialog among emerging scholars in Marketing. With 10 research talks from scholars examining marketing problems from a behavioral and quantitative perspective, the symposium highlighted important current and future streams of research. These are best seen as starting steps, with a specific and narrow focus, potentially leading to more interesting research in future:
 1. Mobile:
   * Focus: How does mobile impact shopping in online and offline channels?
   * Extensions: (1) Mobile "last mile" -- where are the returns on mobile coming from? Advanced user-profiling based on location and movement data, for improved targeting in other channels and analytics on visitation, purchases, competition (2) Beyond shopping: Mobile's impact for health, and education

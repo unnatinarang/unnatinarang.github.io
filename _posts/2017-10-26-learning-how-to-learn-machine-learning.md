@@ -7,7 +7,7 @@ weebly_import: true
 show_date: true
 ---
 
-<img src="https://www.unnatinarang.com/uploads/1/0/9/8/109864012/published/ml.jpg?1515374901=" alt="Picture" loading="lazy"> Let's face it. The hype around big data and machine learning (ML) can be intimidating for noobs. Particularly if you have little background in statistics and/or computer science, you may find this complex territory difficult to navigate. You may wonder how to go about building your toolkit in this space. Where do you even begin?
+<img src="/uploads/1/0/9/8/109864012/published/ml.jpg" alt="Picture" loading="lazy"> Let's face it. The hype around big data and machine learning (ML) can be intimidating for noobs. Particularly if you have little background in statistics and/or computer science, you may find this complex territory difficult to navigate. You may wonder how to go about building your toolkit in this space. Where do you even begin?
 As a marketing major with no programming background until 3 years ago, I shared these concerns before I decided to chart out my own learning path. In this post, I will share quick and helpful tips that I have found useful for getting started in ML. Specifically, I will share my experience with three online course specializations that can be taken via <a href="https://www.coursera.org/">Coursera.org</a>.
 Exposure, exposure, exposure:
 What advice what you give to an aspiring swimmer who is afraid to get into the water? Get into the water! Surrounding myself with machine learning conversations and content helped break the ice. A few things to consider:

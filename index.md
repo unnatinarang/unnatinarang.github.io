@@ -11,6 +11,7 @@ title: "Unnati Narang"
         <div class="links">
           <a href="https://scholar.google.com/citations?user=y-vL4NUAAAAJ">Google Scholar</a>
           <a href="https://giesbusiness.illinois.edu/profile/unnati-narang">Gies faculty profile</a>
+          <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2278986">SSRN</a>
         </div>
       </div>
       <aside class="focus" aria-labelledby="focus-title">

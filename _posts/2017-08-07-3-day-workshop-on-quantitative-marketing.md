@@ -43,4 +43,4 @@ These sessions discussed a broad philosophical overview of how machine-learning 
 Benefits: Two key benefits from these sessions were:
 (1) Review of fundamental machine learning concepts, and
 (2) State of the field for openness to machine learning methods and specific ways to contribute
-All in all, an intense 3-day refresher for some concepts and fresh foundations for some others, and a great first visit to the spectacular WashU campus! <img src="https://www.unnatinarang.com/uploads/1/0/9/8/109864012/washu_orig.jpg" alt="Picture" loading="lazy">
+All in all, an intense 3-day refresher for some concepts and fresh foundations for some others, and a great first visit to the spectacular WashU campus! <img src="/uploads/1/0/9/8/109864012/washu_orig.jpg" alt="Picture" loading="lazy">
